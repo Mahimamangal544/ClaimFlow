@@ -72,7 +72,7 @@ public class SecurityConfig {
 
         config.setAllowedOrigins(List.of(
     "http://localhost:5173",
-    "https://claimflow-frontend.onrender.com"
+    "https://claimflow-frontend-5iit.onrender.com"
 ));
         config.setAllowedMethods(
                 List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
